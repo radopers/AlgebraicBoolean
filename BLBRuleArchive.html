@@ -29,6 +29,7 @@
     caption { text-align: left; padding-bottom: .35rem; color: var(--muted); font-weight: 650; }
     th, td { padding: .42rem .55rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
     thead th { background: var(--panel); color: var(--deep); }
+    .numbers { font-variant-numeric: tabular-nums; }
     .numbers td, .products td { text-align: center; }
     .numbers th, .products th { min-width: 3.4rem; }
     math { font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", math; }
@@ -64,6 +65,10 @@
     <a href="#compaction">Compaction rules</a>
     <a href="#expansion">Expansion and limits</a>
     <a href="#measurements">Compression results</a>
+    <a href="#cost">Timing</a>
+    <a href="#multiply">Multiplication tests</a>
+    <a href="#minimum">Exact minima</a>
+    <a href="FourInput.html">Explore four inputs</a>
     <a href="#programs">The two projects</a>
     <a href="#verification">Verification</a>
   </div></nav>
@@ -119,16 +124,16 @@
 <tr><th scope="row">2</th><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>R</mi><mo>−</mo><mrow><mrow><mo>¬</mo><mi>A</mi></mrow><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></math></td><td><strong>Implemented</strong><br>Complement of the negated literal.</td></tr>
 <tr><th scope="row">2</th><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>R</mi><mo>−</mo><mrow><mi>X</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>⁢</mo><mrow><mrow><mo>¬</mo><mi>A</mi></mrow><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><strong>Implemented</strong><br>The new coefficient is multiplied by 2.</td></tr>
 <tr><th scope="row">3</th><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow><mo>+</mo><mi>R</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow><mo>+</mo><mi>R</mi></mrow></math></td><td><strong>Comment only</strong><br>The comment leaves the two terms as they are.</td></tr>
-<tr><th scope="row">3</th><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mrow><mo>¬</mo><mi>A</mi></mrow><mo>⁢</mo><mi>R</mi></mrow><mo>+</mo><mi>R</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>R</mi><mo>−</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><strong>Corrected · inactive</strong><br>The comment gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>R</mi><mo>−</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></math> and omits the extra R.</td></tr>
-<tr><th scope="row">3</th><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mi>X</mi><mo>⁢</mo><mi>R</mi></mrow><mo>+</mo><mi>R</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>⁢</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><strong>Corrected · inactive</strong><br>The comment gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>⁢</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></mrow><mo>−</mo><mi>R</mi></math> and omits the extra R.</td></tr>
+<tr><th scope="row">3</th><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mrow><mo>¬</mo><mi>A</mi></mrow><mo>⁢</mo><mi>R</mi></mrow><mo>+</mo><mi>R</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>R</mi><mo>−</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><strong>Corrected · two terms retained</strong><br>The original comment gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>R</mi><mo>−</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></math> and omits the extra R.</td></tr>
+<tr><th scope="row">3</th><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mi>X</mi><mo>⁢</mo><mi>R</mi></mrow><mo>+</mo><mi>R</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>⁢</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><strong>Originally inactive · now optional</strong><br>The original comment gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>⁢</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></mrow><mo>−</mo><mi>R</mi></math> and omits the extra R.</td></tr>
 <tr><th scope="row">4</th><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow><mo>−</mo><mrow><mrow><mo>¬</mo><mi>A</mi></mrow><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>X</mi><mo>⁢</mo><mi>R</mi></mrow></math></td><td><strong>Implemented</strong><br>This creates the signed factor.</td></tr>
 <tr><th scope="row">4</th><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mrow><mo>¬</mo><mi>A</mi></mrow><mo>⁢</mo><mi>R</mi></mrow><mo>−</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><mrow><mi>X</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><strong>Implemented</strong><br>The opposite input order changes the sign.</td></tr>
 <tr><th scope="row">4</th><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow><mo>−</mo><mrow><mi>X</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>R</mi><mo>−</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><strong>Comment only</strong><br>The comment is correct. This also equals <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mo>¬</mo><mi>A</mi></mrow><mo>⁢</mo><mi>R</mi></mrow></math>.</td></tr>
 <tr><th scope="row">4</th><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mrow><mo>¬</mo><mi>A</mi></mrow><mo>⁢</mo><mi>R</mi></mrow><mo>−</mo><mrow><mi>X</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi>R</mi><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></mrow></math></td><td><strong>Comment only</strong><br>The comment is correct. The code declines the pair.</td></tr>
     </tbody>
   </table></div>
-  <p>Rule 1 matches terms with coefficients of the same sign and one differing factor on the same variable. Rule 2 matches opposite signs with one extra variable on one term. Rule 4 matches opposite signs and differing positive and negative literals on the same variable. Rule 3’s branch is empty. In particular, the corrected identity <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>X</mi><mo>⁢</mo><mi>R</mi></mrow><mo>+</mo><mi>R</mi><mo>=</mo><mrow><mn>2</mn><mo>⁢</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math> could combine a pair into one term.</p>
-  <p>For unequal coefficients, take a portion of equal magnitude from each coefficient and apply the rule to that portion. Keep the unmatched remainder. Rule 2’s signed case doubles the new coefficient after the portion is selected. The Rule 4 comments give these weighted cases, each in both input orders.</p>
+  <p>Rule 1 matches terms with coefficients of the same sign and one differing factor on the same variable. Rule 2 matches opposite signs with one extra variable on one term. Rule 4 matches opposite signs and differing positive and negative literals on the same variable. The archived Rule 3 branch was empty. The corrected implementation now supports the identity <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>X</mi><mo>⁢</mo><mi>R</mi></mrow><mo>+</mo><mi>R</mi><mo>=</mo><mrow><mn>2</mn><mo>⁢</mo><mrow><mi>A</mi><mo>⁢</mo><mi>R</mi></mrow></mrow></math> for equal signed portions. The gate defaults keep Rules 1, 2 and 4. Set the third flag of <code>CompactingTerms</code> to enable Rule 3. Rewriting <code>!A·R + R</code> as <code>2R − AR</code> would let Rule 2 undo the change.</p>
+  <p>For unequal coefficients, take a portion of equal magnitude from each coefficient and apply the rule to that portion. Keep the unmatched remainder. The signed cases of Rules 2 and 3 double the new coefficient after the portion is selected. The Rule 4 comments give these weighted cases, each in both input orders.</p>
   <div class="table-scroll"><table>
     <caption>All eight weighted Rule 4 examples, grouped by equivalent order</caption>
     <thead><tr><th scope="col">First order</th><th scope="col">Second order</th><th scope="col">Result</th></tr></thead>
@@ -166,7 +171,44 @@
 </section>
 
 <section id="measurements" aria-labelledby="measurements-title">
-  <h2 id="measurements-title">What the old compression numbers tell us</h2>
+  <h2 id="measurements-title">Reproducing the XComp counts</h2>
+  <p><strong>All six parenthesized values match stored term counts.</strong> Two five-input XOR chains joined by XOR give 26 mixed terms. XOR with one more input gives 27. The same construction reproduces every ordinary and literal count in the note. The original note omits the circuit, so the historical procedure remains uncertain.</p>
+  <div class="table-scroll"><table class="numbers">
+    <caption>Stored terms at the last XOR · each arrow shows the count before and after that gate’s rule pass</caption>
+    <thead><tr><th scope="col">Inputs</th><th scope="col">Grouping</th><th scope="col">Normal</th><th scope="col">invComp</th><th scope="col">XComp</th><th scope="col">XComp + Rule 3 (final)</th></tr></thead>
+    <tbody><tr><th scope="row">2</th><td>chain</td><td>3</td><td>3 → <strong>2</strong></td><td>3 → <strong>2</strong></td><td>2</td></tr>
+<tr><th scope="row">3</th><td>chain</td><td>7</td><td>5 → <strong>5</strong></td><td>5 → <strong>3</strong></td><td>3</td></tr>
+<tr><th scope="row">4</th><td>chain</td><td>15</td><td>11 → <strong>10</strong></td><td>7 → <strong>4</strong></td><td>4</td></tr>
+<tr><th scope="row">5</th><td>chain</td><td>31</td><td>21 → <strong>21</strong></td><td>9 → <strong>5</strong></td><td>5</td></tr>
+<tr><th scope="row">6</th><td>chain</td><td>63</td><td>43 → <strong>42</strong></td><td>11 → <strong>6</strong></td><td>6</td></tr>
+<tr><th scope="row">7</th><td>chain</td><td>127</td><td>85 → <strong>85</strong></td><td>13 → <strong>7</strong></td><td>7</td></tr>
+<tr><th scope="row">8</th><td>chain</td><td>255</td><td>171 → <strong>170</strong></td><td>15 → <strong>8</strong></td><td>8</td></tr>
+<tr><th scope="row">9</th><td>chain</td><td>511</td><td>341 → <strong>341</strong></td><td>17 → <strong>9</strong></td><td>9</td></tr>
+<tr><th scope="row">10</th><td>chain</td><td>1023</td><td>683 → <strong>682</strong></td><td>19 → <strong>10</strong></td><td>10</td></tr>
+<tr><th scope="row">10</th><td>5+5</td><td>1023</td><td>483 → <strong>482</strong></td><td>35 → <strong>26</strong></td><td>26</td></tr>
+<tr><th scope="row">11</th><td>chain</td><td>2047</td><td>1365 → <strong>1365</strong></td><td>21 → <strong>11</strong></td><td>11</td></tr>
+<tr><th scope="row">11</th><td>5+5+1</td><td>2047</td><td>965 → <strong>965</strong></td><td>53 → <strong>27</strong></td><td>27</td></tr></tbody>
+  </table></div>
+  <p><strong>Read each arrow independently.</strong> The two columns start with the same circuit, but the operand lists have already been compacted by different rules at earlier gates. In each column the left number counts terms after forming <var>p</var> + <var>q</var> − 2<var>pq</var> and collecting equal masks. The right number counts them after the selected rules run. The earlier “Before XComp” heading referred to the left number in the XComp column.</p>
+  <h3>How to reproduce the two largest rows</h3>
+  <p>Build each chain from left to right, applying the selected rules after every gate. Use no compaction for Normal, Rules 1 and 2 for invComp, and Rules 1, 2 and 4 for XComp. The last column adds Rule 3. Count with <code>GetTermsCount()</code> and compare the output on each input row with the parity of that row.</p>
+  <div class="equation"><strong>10 inputs</strong> &nbsp; (A ⊕ B ⊕ C ⊕ D ⊕ E) ⊕ (F ⊕ G ⊕ H ⊕ I ⊕ J)<br>
+  <strong>11 inputs</strong> &nbsp; the ten-input result ⊕ K</div>
+  <p>Each five-input chain ends with five mixed terms. The XOR formula <var>p</var> + <var>q</var> − 2<var>pq</var> produces 5 + 5 + 25 = 35 terms before compaction. BLB reduces these to 26. The next XOR produces 26 + 1 + 26 = 53 terms and leaves 27. In a single chain the same functions give 10 and 11 terms.</p>
+  <h3 id="gate-trial">Separating earlier savings from the final pass</h3>
+  <div class="table-scroll"><table class="numbers">
+    <caption>Two rule choices for the last XOR with identical operands in each row</caption>
+    <thead><tr><th scope="col">Inputs</th><th scope="col">Earlier gates</th><th scope="col">Operands</th><th scope="col">Pairs</th><th scope="col">Before pass</th><th scope="col">Rules 1, 2</th><th scope="col">Rules 1, 2, 4</th></tr></thead>
+    <tbody><tr><th scope="row">10 (5+5)</th><td>InvComp</td><td>21 × 21</td><td>441</td><td>483</td><td>482</td><td>26</td></tr>
+<tr><th scope="row">10 (5+5)</th><td>XComp</td><td>5 × 5</td><td>25</td><td>35</td><td>34</td><td>26</td></tr>
+<tr><th scope="row">11 (5+5+1)</th><td>InvComp</td><td>482 × 1</td><td>482</td><td>965</td><td>965</td><td>27</td></tr>
+<tr><th scope="row">11 (5+5+1)</th><td>XComp</td><td>26 × 1</td><td>26</td><td>53</td><td>53</td><td>27</td></tr>
+<tr><th scope="row">11 (chain)</th><td>InvComp</td><td>682 × 1</td><td>682</td><td>1365</td><td>1365</td><td>11</td></tr>
+<tr><th scope="row">11 (chain)</th><td>XComp</td><td>10 × 1</td><td>10</td><td>21</td><td>21</td><td>11</td></tr></tbody>
+  </table></div>
+  <p>Follow the 5+5+1 rows. Literal compaction leaves 482 terms at ten inputs. Adding K creates 482 + 1 + 482 = 965. Mixed compaction leaves 26 at ten inputs, so adding K creates only 26 + 1 + 26 = 53. These are different paths. Enabling Rule 4 only at the final gate can still reach 27 terms from 965, but the 482 product pairs have already been visited. Using it throughout visits only 26 pairs at that gate.</p>
+  <p>The straight chain adds one variable at a time. With mixed compaction the last gate starts with <var>n</var> − 1 terms on the left and one on the right. It forms 2<var>n</var> − 1 terms and finishes with <var>n</var> in these tests. Grouping helps the literal representation here and costs extra terms in the mixed one. The surviving note does not explain the choice.</p>
+  <h3>The original note</h3>
   <div class="table-scroll"><table class="numbers">
     <caption>Transcription of <code>BLB/Booleandoc/compacting.txt</code></caption>
     <thead><tr><th scope="col">Bits</th><th scope="col">Max</th><th scope="col">Normal</th><th scope="col">invComp</th><th scope="col">Recorded %</th><th scope="col">XComp</th></tr></thead>
@@ -177,8 +219,165 @@
 <tr><th scope="row">10</th><td>1024</td><td>1023</td><td>482</td><td>47%</td><td>(26)</td></tr>
 <tr><th scope="row">11</th><td>2048</td><td>2047</td><td>965</td><td>47%</td><td>(27)</td></tr></tbody>
   </table></div>
-  <p>The percentage column is approximately <code>invComp</code> divided by <code>max</code>. The normal counts are all <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mi>n</mi></msup><mo>−</mo><mn>1</mn></math>. The heading <code>XComp</code>, the small values, and the use of <code>GetTermsCount()</code> in the project make stored term counts a plausible reading of the parentheses. The note gives no input expression, insertion order, or explanation of the parentheses. The available logs do not tie <code>(27)</code> to a specific run, so its meaning remains unconfirmed.</p>
-  <p>Parity is a candidate because its ordinary expansion has exactly the recorded normal counts. OR also has <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mi>n</mi></msup><mo>−</mo><mn>1</mn></math> expanded terms, so that column alone does not identify the function. To test parity, I built its ordinary polynomial with coefficient <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mrow><mo>|</mo><mi>S</mi><mo>|</mo><mo>−</mo><mn>1</mn></mrow></msup></math> for each nonempty support <var>S</var>. I compacted it in ascending and descending mask order and also built it as a chain of XOR gates. Every result was checked on all its input rows.</p>
+  <p>The recorded percentages approximate invComp divided by the number of input rows. The parentheses are preserved above as written.</p>
+  <h3>What Rule 3 changes</h3>
+  <p>Rule 3 matched no pairs in the reconstructed parity circuits. A separate test used <code>((A AND B) XOR (A OR NOT C)) XOR A</code>. Enabling Rule 3 at the final gate changed four terms to three by combining <code>A·xB·C + AC</code> into <code>2ABC</code>. Both forms gave the correct output on all eight rows. The function also has a direct two-term form, <code>AB + !A·!C</code>.</p>
+  <h3 id="cost">What compression costs</h3>
+  <div class="table-scroll"><table class="numbers">
+    <caption>Eleven inputs · median microseconds per operation · grouped except for the chain</caption>
+    <thead><tr><th scope="col">Method</th><th scope="col">Terms</th><th scope="col">Build</th><th scope="col">Of which compaction</th><th scope="col">Evaluate 2,048 rows</th></tr></thead>
+    <tbody><tr><th scope="row">Ordinary</th><td>2047</td><td>4,671.70</td><td>0.00</td><td>12,498.50</td></tr>
+<tr><th scope="row">Literal</th><td>965</td><td>14,272.30</td><td>13,175.30</td><td>6,265.30</td></tr>
+<tr><th scope="row">Mixed</th><td>27</td><td>74.29</td><td>59.96</td><td>290.38</td></tr>
+<tr><th scope="row">Mixed + Rule 3</th><td>27</td><td>83.52</td><td>68.56</td><td>295.18</td></tr>
+<tr><th scope="row">Mixed chain</th><td>11</td><td>48.67</td><td>37.94</td><td>144.61</td></tr>
+<tr><th scope="row">Direct XOR</th><td>—</td><td>—</td><td>—</td><td>5.06</td></tr></tbody>
+  </table></div>
+  <p>Build includes every gate and its compaction pass. Evaluation uses the finished expression. Direct XOR computes the same rows with integer bit operations, without constructing an expression. All methods sum the outputs without storing the table. Timings are local medians of 11 warmed batches in a .NET 10 Release build with tiered compilation off.</p>
+  <p>For the grouped circuit, mixed compaction spends most of the build time searching for reductions. Keeping the intermediate lists small still saves more work at the following gates. The literal pass at the last gate scans 965 terms and leaves all 965. For evaluating every row, direct XOR is fastest here. A symbolic result serves a different purpose when another calculation will use it.</p>
+  <h3 id="multiply">Avoiding pair products while keeping mixed terms</h3>
+  <p><strong>When the circuit identifies a parity block Q</strong>, use <var>P</var> ⊕ <var>Q</var> = <var>Q</var> + <var>P</var>(1 − 2<var>Q</var>). For a parity of fresh inputs, 1 − 2<var>Q</var> = ∏<sub>i</sub>(1 − 2<var>A</var><sub>i</sub>). Each factor equals −<var>X</var><sub>i</sub>. The whole multiplier is one signed term. It represents the sign associated with Q, while Q itself remains a 0/1 expression.</p>
+  <p>The prototype builds both five-input chains as before, then appends five signed products to the five terms of Q. This replaces 25 pair products at the join with five, and produces ten terms directly. The appended eleventh input uses the same identity. All three constructions were checked on every row.</p>
+  <div class="table-scroll"><table class="numbers">
+    <caption>Mixed parity builds · final terms / median build time in µs</caption>
+    <thead><tr><th scope="col">Inputs</th><th scope="col">Grouped</th><th scope="col">Chain</th><th scope="col">Grouped with signed join</th></tr></thead>
+    <tbody><tr><th scope="row">10</th><td>26 / 31.28</td><td>10 / 39.46</td><td>10 / 15.10</td></tr>
+<tr><th scope="row">11</th><td>27 / 74.29</td><td>11 / 48.67</td><td>11 / 16.55</td></tr></tbody>
+  </table></div>
+  <p><strong>When both expressions share fixed literals</strong>, index one list by the values of the variables that occur as A or !A in every term on both sides. For any two different keys the product contains A·!A and vanishes. Absent and signed factors cannot constrain the key. The prototype keeps BLB’s original multiplication and collection order within matching groups.</p>
+  <div class="table-scroll"><table class="numbers">
+    <caption>Multiplying two selected parity expressions · includes index construction and term collection</caption>
+    <thead><tr><th scope="col">Selectors</th><th scope="col">Terms</th><th scope="col">All pairs</th><th scope="col">Pairs visited</th><th scope="col">Result terms</th><th scope="col">All (µs)</th><th scope="col">Indexed (µs)</th></tr></thead>
+    <tbody><tr><th scope="row">0</th><td>1 × 1</td><td>1</td><td>1</td><td>1</td><td>0.093</td><td>0.096</td></tr>
+<tr><th scope="row">1</th><td>3 × 3</td><td>9</td><td>5</td><td>5</td><td>0.376</td><td>0.454</td></tr>
+<tr><th scope="row">2</th><td>8 × 8</td><td>64</td><td>18</td><td>18</td><td>1.389</td><td>1.478</td></tr>
+<tr><th scope="row">3</th><td>20 × 20</td><td>400</td><td>56</td><td>56</td><td>4.995</td><td>4.249</td></tr>
+<tr><th scope="row">4</th><td>40 × 40</td><td>1,600</td><td>109</td><td>109</td><td>13.492</td><td>8.404</td></tr>
+<tr><th scope="row">5</th><td>80 × 80</td><td>6,400</td><td>214</td><td>214</td><td>39.088</td><td>16.797</td></tr>
+<tr><th scope="row">6</th><td>160 × 160</td><td>25,600</td><td>428</td><td>428</td><td>126.003</td><td>33.875</td></tr></tbody>
+  </table></div>
+  <p>Two multiplexers share selector bits. Each chooses a parity from its own four data inputs. Each branch carries the full selector assignment. The benchmark multiplies the two resulting lists before any further compaction. It checks the same masks, coefficients and order against the full loop and verifies every input row. Indexing has a setup cost on small lists. With no shared key the code uses the ordinary loop. If every pair yields a distinct nonzero term, writing an explicit expanded product already requires one output per pair.</p>
+  <h3 id="minimum">Which functions really require the most terms?</h3>
+  <p><strong>All 65,536 four-input functions fit in at most six mixed terms. Exactly 24 need six.</strong> This is the minimum possible size for each function, maximized over all functions. It assumes 0/1 output, integer coefficients, and one factor per input chosen from 1, A, !A and xA. The constant counts as one term. Zero uses the empty sum.</p>
+  <p><a href="FourInput.html">Explore every four-input function and its shortest expression</a> · <a href="minimum-terms.csv">Download all results and expressions</a></p>
+  <div class="table-scroll"><table class="numbers">
+    <caption>Worst stored counts over every truth table · all constants included</caption>
+    <thead><tr><th scope="col">Inputs</th><th scope="col">Functions</th><th scope="col">Ordinary</th><th scope="col">Pure signed</th><th scope="col">Greedy 1, 2</th><th scope="col">Greedy 1, 2, 4</th><th scope="col">Exact mixed</th><th scope="col">At exact maximum</th></tr></thead>
+    <tbody><tr><th scope="row">1</th><td>4</td><td>2</td><td>1</td><td>1</td><td>1</td><td><strong>1</strong></td><td>3</td></tr>
+<tr><th scope="row">2</th><td>16</td><td>4</td><td>4</td><td>2</td><td>2</td><td><strong>2</strong></td><td>6</td></tr>
+<tr><th scope="row">3</th><td>256</td><td>8</td><td>8</td><td>5</td><td>4</td><td><strong>3</strong></td><td>66</td></tr>
+<tr><th scope="row">4</th><td>65,536</td><td>16</td><td>16</td><td>9</td><td>9</td><td><strong>6</strong></td><td>24</td></tr></tbody>
+  </table></div>
+  <p>The greedy columns start with the unique reduced polynomial in ascending mask order. The pure signed column uses −1 and +1 for both inputs and output, with rational coefficients. It counts nonzero Walsh coefficients, including the constant. Every signed transform was inverted and checked.</p>
+  <div class="table-scroll"><table class="numbers">
+    <caption>Four-input functions · number of stored terms</caption>
+    <thead><tr><th scope="col">Function</th><th scope="col">Ordinary</th><th scope="col">Pure signed</th><th scope="col">Greedy 1, 2</th><th scope="col">Greedy 1, 2, 4</th><th scope="col">Exact mixed</th></tr></thead>
+    <tbody><tr><th scope="row">!A!B!C!D</th><td>16</td><td>16</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><th scope="row">AND</th><td>1</td><td>16</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><th scope="row">OR</th><td>15</td><td>16</td><td>6</td><td>6</td><td>2</td></tr>
+<tr><th scope="row">XOR</th><td>15</td><td>1</td><td>8</td><td>6</td><td>4</td></tr>
+<tr><th scope="row">0, 2 or 3 inputs on</th><td>16</td><td>16</td><td>7</td><td>7</td><td>6</td></tr></tbody>
+  </table></div>
+  <h3 id="histogram">How often do four-input functions need six terms?</h3>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 446" width="840" height="446"
+    role="img" aria-labelledby="hist-title hist-desc" style="max-width:100%;height:auto">
+    <title id="hist-title">Minimum mixed terms per four-input function</title>
+    <desc id="hist-desc">0 terms, 1 functions; 1 terms, 81 functions; 2 terms, 2220 functions; 3 terms, 20928 functions; 4 terms, 38142 functions; 5 terms, 4140 functions; 6 terms, 24 functions</desc>
+    <rect width="840" height="446" rx="12" fill="#f1f5ed"/>
+    <g font-family="Segoe UI, sans-serif" fill="#183c35" style="font-variant-numeric:tabular-nums">
+    <text x="24" y="37" font-size="23" font-weight="600">Minimum mixed terms per four-input function</text>
+    <text x="24" y="65" font-size="16" fill="#495b54">All 65,536 truth tables  ·  0/1 output  ·  Integer coefficients</text>
+    <g font-size="15" font-weight="600" fill="#495b54">
+    <text x="25" y="103">Terms</text><text x="96" y="103">Number of functions</text>
+    <text x="684" y="103" text-anchor="end">Functions</text><text x="812" y="103" text-anchor="end">Share</text></g>
+<path d="M96 114V402" stroke="#cad8cd"/><text x="96" y="426" text-anchor="middle" font-size="14" fill="#495b54">0</text>
+<path d="M214 114V402" stroke="#cad8cd"/><text x="214" y="426" text-anchor="middle" font-size="14" fill="#495b54">10,000</text>
+<path d="M332 114V402" stroke="#cad8cd"/><text x="332" y="426" text-anchor="middle" font-size="14" fill="#495b54">20,000</text>
+<path d="M450 114V402" stroke="#cad8cd"/><text x="450" y="426" text-anchor="middle" font-size="14" fill="#495b54">30,000</text>
+<path d="M568 114V402" stroke="#cad8cd"/><text x="568" y="426" text-anchor="middle" font-size="14" fill="#495b54">40,000</text>
+<g font-size="18">
+        <text x="44" y="140" text-anchor="middle">0</text>
+        <rect x="96" y="122" width="0.0118" height="24" fill="#518277"/>
+        <text x="684" y="140" text-anchor="end" font-weight="600">1</text>
+        <text x="812" y="140" text-anchor="end">0.0015%</text></g>
+<g font-size="18">
+        <text x="44" y="181" text-anchor="middle">1</text>
+        <rect x="96" y="163" width="0.9558" height="24" fill="#518277"/>
+        <text x="684" y="181" text-anchor="end" font-weight="600">81</text>
+        <text x="812" y="181" text-anchor="end">0.1236%</text></g>
+<g font-size="18">
+        <text x="44" y="222" text-anchor="middle">2</text>
+        <rect x="96" y="204" width="26.196" height="24" fill="#518277"/>
+        <text x="684" y="222" text-anchor="end" font-weight="600">2,220</text>
+        <text x="812" y="222" text-anchor="end">3.3875%</text></g>
+<g font-size="18">
+        <text x="44" y="263" text-anchor="middle">3</text>
+        <rect x="96" y="245" width="246.9504" height="24" fill="#518277"/>
+        <text x="684" y="263" text-anchor="end" font-weight="600">20,928</text>
+        <text x="812" y="263" text-anchor="end">31.9336%</text></g>
+<g font-size="18">
+        <text x="44" y="304" text-anchor="middle">4</text>
+        <rect x="96" y="286" width="450.0756" height="24" fill="#165545"/>
+        <text x="684" y="304" text-anchor="end" font-weight="600">38,142</text>
+        <text x="812" y="304" text-anchor="end">58.2001%</text></g>
+<g font-size="18">
+        <text x="44" y="345" text-anchor="middle">5</text>
+        <rect x="96" y="327" width="48.852" height="24" fill="#518277"/>
+        <text x="684" y="345" text-anchor="end" font-weight="600">4,140</text>
+        <text x="812" y="345" text-anchor="end">6.3171%</text></g>
+<g font-size="18">
+        <text x="44" y="386" text-anchor="middle">6</text>
+        <rect x="96" y="368" width="0.2832" height="24" fill="#518277"/>
+        <text x="684" y="386" text-anchor="end" font-weight="600">24</text>
+        <text x="812" y="386" text-anchor="end">0.0366%</text></g></g></svg>
+  <p><strong>61,372 functions (93.65%) fit in four terms or fewer.</strong>
+  The mean minimum is 3.673 terms and the median is four. The all-false table uses zero terms.
+  The 81 one-term functions correspond to three choices per input (absent, positive or negated), including the constant 1 when all inputs are absent.</p>
+  <p>These counts give each truth table the same weight. The greedy BLB pass with Rules 1, 2 and 4 in ascending mask order reached four terms or fewer for 27,630 tables (42.16%). The exact minimum measures what the representation can achieve.</p>
+  <p><a href="term-histogram.csv">Histogram with cumulative counts (CSV)</a> · <a href="term-histogram.svg">Full-size histogram (SVG)</a></p>
+  <h3>Why symmetry matters</h3>
+  <p><strong>The all-negated AND.</strong> The output <code>!A!B!C!D</code> is 1 only at 0000. Expanding (1 − A)(1 − B)(1 − C)(1 − D) yields 16 nonzero products, one per subset including the empty subset. This reaches the ordinary maximum 2<sup>n</sup>. The smaller limit 2<sup>n</sup> − 1 applies when the output at the all-zero row is zero. In the pure signed encoding, the constant is −7/8 and every other coefficient is ±1/8. Mixed BLB stores the whole product in one term.</p>
+  <p>Building this function by AND of four inverted inputs produced one term. Building an OR chain first and inverting the result left five terms in the archived gate routines. For OR itself, the chain produced four terms and the form <code>1 − !A!B!C!D</code> produced two. A single pass on the expanded OR polynomial left six. The construction order matters even for this simple function.</p>
+  <p><strong>A six-term example.</strong> Table <code>0x7EE9</code> is true exactly when zero, two or three inputs are on. Both pure polynomials have 16 terms. In mixed notation, subtract the five false rows from 1.</p>
+  <div class="equation"><code>1 − A!B!C!D − !AB!C!D − !A!BC!D − !A!B!CD − ABCD</code></div>
+  <p>The lower-bound search below proves that five mixed terms cannot suffice. All 24 six-term functions have at least eight pure signed coefficients. Choosing the shorter of the pure signed and integer mixed representations therefore still leaves six as the worst case for four inputs.</p>
+  <h3>What each rule contributes</h3>
+  <p>From the expanded all-negated AND, Rule 2 alone reduces 16 terms to one using <code>R − AR = !A·R</code>. Rule 4 alone leaves 16. It needs a complementary literal such as !A before it can create xA. This is why the payoff from adding Rule 4 to a parity chain depends on the earlier rules.</p>
+  <div class="table-scroll"><table class="numbers">
+    <caption>One pass on all 65,536 four-input polynomials in ascending mask order</caption>
+    <thead><tr><th scope="col">Enabled rules</th><th scope="col">Mean terms</th><th scope="col">Maximum</th></tr></thead>
+    <tbody><tr><th scope="row">None</th><td>9.960</td><td>16</td></tr>
+<tr><th scope="row">1</th><td>9.960</td><td>16</td></tr>
+<tr><th scope="row">2</th><td>4.825</td><td>9</td></tr>
+<tr><th scope="row">1, 2</th><td>4.825</td><td>9</td></tr>
+<tr><th scope="row">4</th><td>9.960</td><td>16</td></tr>
+<tr><th scope="row">1, 4</th><td>9.960</td><td>16</td></tr>
+<tr><th scope="row">2, 4</th><td>4.791</td><td>9</td></tr>
+<tr><th scope="row">1, 2, 4</th><td>4.791</td><td>9</td></tr>
+<tr><th scope="row">Exact mixed minimum</th><td>3.673</td><td>6</td></tr></tbody>
+  </table></div>
+  <p>Adding Rule 4 to Rules 1 and 2 shortened 11,060 four-input results, left 46,165 unchanged and lengthened 8,311. The average improvement is small for these equally weighted truth tables. The large parity gains come from a different experiment that compacts at every gate. A balanced parity table has a simple pattern even though half its outputs are true.</p>
+  <h3>How the exact counts were verified</h3>
+  <ol>
+    <li><strong>Construct expressions.</strong> Start at the zero table. Each step adds a mixed term with coefficient +1 or −1 while keeping every row at 0 or 1. A breadth-first search records a path to every table. BLB evaluates each path on every input row. This gives an upper bound because unrestricted expressions could have non-Boolean intermediate values.</li>
+    <li><strong>Prove lower bounds.</strong> Reduce any integer expression modulo 2. Every xA becomes 1, each even coefficient disappears, and each odd term flips the rows of a single partial assignment. For four inputs there are 3<sup>4</sup> = 81 such sets of rows, since each input can be fixed to 0, fixed to 1, or free. A second breadth-first search finds the fewest flips needed for every table. No integer expression can use fewer terms. Both searches give a maximum of six.</li>
+    <li><strong>Close the individual gaps.</strong> For 1,164 four-input functions the bounds differed by one. To reach the lower bound all coefficients must be odd and all row sets distinct, since duplicates cancel modulo 2. The program enumerates every shortest collection of row sets. Modulo 4 an odd coefficient is +1 or −1. For every collection it tries every possible sign pattern from xA factors and the overall signs. None realizes the target modulo 4, excluding a shorter integer sum in every remaining case.</li>
+  </ol>
+  <p>An independent check uses subset dynamic programming for the lower bounds and binary linear elimination to test the sign possibilities. A separate evaluation of the displayed expressions checks all 1,048,576 four-input output bits.</p>
+  <p><strong>For more inputs.</strong> Fix all but one input. The remaining output is 0, 1, A or !A. Multiplying it by the literals for the fixed inputs costs at most one term per assignment, so every function fits in at most 2<sup>n−1</sup> mixed terms. Keeping three inputs free improves this to 3 × 2<sup>n−3</sup> for n ≥ 3, using the verified three-input maximum. For eleven inputs this gives an upper bound of 768. It makes no claim that any function needs all 768 or that a greedy pass will attain the bound.</p>
+  <p>There are still hard functions. At eleven inputs each odd term can flip one of 3<sup>11</sup> row sets modulo 2. Repeated sets cancel in pairs. The number of subsets of size at most 180 from these 177,147 choices is ∑<sub>k=0</sub><sup>180</sup> binom(177147, k), which is less than 2<sup>2048</sup>. Thus some eleven-input functions require at least 181 integer mixed terms.</p>
+  <h3>Comparing greedy insertion orders</h3>
+  <p>An eleven-input function has 2,048 input rows. There are 2<sup>2048</sup> possible single-output functions. The following separate experiment covers all functions through four inputs. It uses finite differences to build the ordinary polynomial, including its constant, then inserts the nonzero terms in the indicated mask order. Each result was checked on every row. Adding Rule 3 produced zero matches in both orders.</p>
+  <div class="table-scroll"><table class="numbers">
+    <caption>Largest stored counts when compacting an ordinary polynomial once</caption>
+    <thead><tr><th scope="col">Inputs</th><th scope="col">Functions</th><th scope="col">Ascending literal</th><th scope="col">Ascending mixed</th><th scope="col">Descending literal</th><th scope="col">Descending mixed</th></tr></thead>
+    <tbody><tr><th scope="row">2</th><td>16</td><td>2</td><td>2</td><td>3</td><td>2</td></tr>
+<tr><th scope="row">3</th><td>256</td><td>5</td><td>4</td><td>5</td><td>5</td></tr>
+<tr><th scope="row">4</th><td>65,536</td><td>9</td><td>9</td><td>11</td><td>10</td></tr></tbody>
+  </table></div>
+  <p><strong>A ten-input counterexample.</strong> Compare two five-bit numbers for equality. With one number indexing rows and the other columns, the output is a 32 × 32 identity matrix. Each mixed term factors into a function of the first number times a function of the second, so its matrix has rank at most one. Rank 32 requires at least 32 terms. One term per equal pair achieves 32. With an eleventh enable bit, setting it to 1 gives the same lower bound, and multiplying each term by the enable bit still uses 32. Both constructions passed every row.</p>
+  <h3>Why earlier parity runs gave different counts</h3>
+  <p>Parity and OR both have <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mi>n</mi></msup><mo>−</mo><mn>1</mn></math> expanded terms, so that column alone does not identify the function. To test parity, I built its ordinary polynomial with coefficient <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mrow><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mrow><mo>|</mo><mi>S</mi><mo>|</mo><mo>−</mo><mn>1</mn></mrow></msup></math> for each nonempty support <var>S</var>. I compacted it in ascending and descending mask order and also built it as a chain of XOR gates. Every result was checked on all its input rows.</p>
   <div class="table-scroll"><table class="numbers">
     <caption>Reproduction on parity using the archived BLB code</caption>
     <thead><tr><th scope="col">Bits</th><th scope="col">Ascending, literal</th><th scope="col">Ascending, mixed</th><th scope="col">Descending, literal</th><th scope="col">Descending, mixed</th><th scope="col">XOR chain</th></tr></thead>
@@ -189,7 +388,7 @@
 <tr><th scope="row">10</th><td>512</td><td>44</td><td>242</td><td>10</td><td>10</td></tr>
 <tr><th scope="row">11</th><td>1024</td><td>57</td><td>485</td><td>11</td><td>11</td></tr></tbody>
   </table></div>
-  <p>“Literal” enables Rules 1 and 2 from a positive-monomial starting expression. “Mixed” also enables Rule 4, which can introduce <code>xA</code>. The XOR chain uses the existing <code>BoolXOR</code> routine with its built-in compaction. At 11 inputs the mixed results were 57 or 11 terms depending on order. Those results show that a count as small as 27 is plausible, while leaving the historical result unresolved.</p>
+  <p>“Literal” enables Rules 1 and 2 from a positive-monomial starting expression. “Mixed” also enables Rule 4, which can introduce <code>xA</code>. The XOR chain uses the existing <code>BoolXOR</code> routine with its built-in compaction. At 11 inputs the mixed results were 57 or 11 terms depending on order. Grouping the gates into two chains explains how a third count, 27, can arise.</p>
 
   <h3>Why XOR can stay compact</h3>
   <p>Writing <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>X</mi><mi>k</mi></msub><mo>=</mo><mn>2</mn><msub><mi>A</mi><mi>k</mi></msub><mo>−</mo><mn>1</mn></math>, parity of the first <var>k</var> inputs satisfies a simple recurrence.</p>
@@ -208,9 +407,9 @@
 <section id="verification" aria-labelledby="verification-title">
   <h2 id="verification-title">Verification and source locations</h2>
   <p>A local harness compiled the archived C# against the installed .NET runtime and called the selected methods directly. Both archived BLB rule suites passed. The multiplication check compared 4,096 ordered products of all possible factor masks on three variables, evaluating every product on all eight rows. The compaction check compared 9,216 ordered two-term inputs on two variables, including unequal positive and negative coefficients, over all four rows. The original LinearBoolean3 back-transformation recovered the correct rows for all 256 three-input functions.</p>
-  <p>The rule identities in the tables can also be checked without the code. Set <var>R</var> to 1 and evaluate both sides at <var>A</var> equal to 0 and 1. Multiplication by the common <var>R</var> then gives the identity for every assignment of the other variables. This check distinguishes the valid formulas from the two incorrect comments in the unused Rule 3.</p>
+  <p>The rule identities in the tables can also be checked without the code. Set <var>R</var> to 1 and evaluate both sides at <var>A</var> equal to 0 and 1. Multiplication by the common <var>R</var> then gives the identity for every assignment of the other variables. This check distinguishes the valid formulas from the two incorrect formulas in the original Rule 3 comments.</p>
   <ul>
-    <li><code>BLB/BLB/EBBase/EBBase.cs</code>, lines 14–18 for the representation, 158–546 for the matchers, 550–726 for multiplication and evaluation, 796–875 and 1455–1590 for expansion, and 1706–2113 for compaction.</li>
+    <li><code>BLB/BLB/EBBase/EBBase.cs</code>, lines 14–18 for the representation, 174–588 for the matchers, 590–769 for multiplication and evaluation, 836–911 and 1490–1635 for expansion, and 1730–2143 for compaction.</li>
     <li><code>BLB/BLB/Tests/Tests.cs</code> for the archived compaction and multiplication tests, and <code>BLB/Booleandoc/compacting.txt</code> for the original counts.</li>
     <li><code>BLB/BLB/Program.cs</code> and <code>BLB/BLB/EBOGR/EBOGR.cs</code> for the hash and ruler experiments.</li>
     <li><code>LinearBoolean3/LinearBoolean/LinearBooleanBase.cs</code> and <code>Program.cs</code> for the original arithmetic and the three-input verification loop.</li>

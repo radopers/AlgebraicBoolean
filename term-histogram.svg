@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 446" width="840" height="446"
+    role="img" aria-labelledby="hist-title hist-desc" style="max-width:100%;height:auto">
+    <title id="hist-title">Minimum mixed terms per four-input function</title>
+    <desc id="hist-desc">0 terms, 1 functions; 1 terms, 81 functions; 2 terms, 2220 functions; 3 terms, 20928 functions; 4 terms, 38142 functions; 5 terms, 4140 functions; 6 terms, 24 functions</desc>
+    <rect width="840" height="446" rx="12" fill="#f1f5ed"/>
+    <g font-family="Segoe UI, sans-serif" fill="#183c35" style="font-variant-numeric:tabular-nums">
+    <text x="24" y="37" font-size="23" font-weight="600">Minimum mixed terms per four-input function</text>
+    <text x="24" y="65" font-size="16" fill="#495b54">All 65,536 truth tables  ·  0/1 output  ·  Integer coefficients</text>
+    <g font-size="15" font-weight="600" fill="#495b54">
+    <text x="25" y="103">Terms</text><text x="96" y="103">Number of functions</text>
+    <text x="684" y="103" text-anchor="end">Functions</text><text x="812" y="103" text-anchor="end">Share</text></g>
+<path d="M96 114V402" stroke="#cad8cd"/><text x="96" y="426" text-anchor="middle" font-size="14" fill="#495b54">0</text>
+<path d="M214 114V402" stroke="#cad8cd"/><text x="214" y="426" text-anchor="middle" font-size="14" fill="#495b54">10,000</text>
+<path d="M332 114V402" stroke="#cad8cd"/><text x="332" y="426" text-anchor="middle" font-size="14" fill="#495b54">20,000</text>
+<path d="M450 114V402" stroke="#cad8cd"/><text x="450" y="426" text-anchor="middle" font-size="14" fill="#495b54">30,000</text>
+<path d="M568 114V402" stroke="#cad8cd"/><text x="568" y="426" text-anchor="middle" font-size="14" fill="#495b54">40,000</text>
+<g font-size="18">
+        <text x="44" y="140" text-anchor="middle">0</text>
+        <rect x="96" y="122" width="0.0118" height="24" fill="#518277"/>
+        <text x="684" y="140" text-anchor="end" font-weight="600">1</text>
+        <text x="812" y="140" text-anchor="end">0.0015%</text></g>
+<g font-size="18">
+        <text x="44" y="181" text-anchor="middle">1</text>
+        <rect x="96" y="163" width="0.9558" height="24" fill="#518277"/>
+        <text x="684" y="181" text-anchor="end" font-weight="600">81</text>
+        <text x="812" y="181" text-anchor="end">0.1236%</text></g>
+<g font-size="18">
+        <text x="44" y="222" text-anchor="middle">2</text>
+        <rect x="96" y="204" width="26.196" height="24" fill="#518277"/>
+        <text x="684" y="222" text-anchor="end" font-weight="600">2,220</text>
+        <text x="812" y="222" text-anchor="end">3.3875%</text></g>
+<g font-size="18">
+        <text x="44" y="263" text-anchor="middle">3</text>
+        <rect x="96" y="245" width="246.9504" height="24" fill="#518277"/>
+        <text x="684" y="263" text-anchor="end" font-weight="600">20,928</text>
+        <text x="812" y="263" text-anchor="end">31.9336%</text></g>
+<g font-size="18">
+        <text x="44" y="304" text-anchor="middle">4</text>
+        <rect x="96" y="286" width="450.0756" height="24" fill="#165545"/>
+        <text x="684" y="304" text-anchor="end" font-weight="600">38,142</text>
+        <text x="812" y="304" text-anchor="end">58.2001%</text></g>
+<g font-size="18">
+        <text x="44" y="345" text-anchor="middle">5</text>
+        <rect x="96" y="327" width="48.852" height="24" fill="#518277"/>
+        <text x="684" y="345" text-anchor="end" font-weight="600">4,140</text>
+        <text x="812" y="345" text-anchor="end">6.3171%</text></g>
+<g font-size="18">
+        <text x="44" y="386" text-anchor="middle">6</text>
+        <rect x="96" y="368" width="0.2832" height="24" fill="#518277"/>
+        <text x="684" y="386" text-anchor="end" font-weight="600">24</text>
+        <text x="812" y="386" text-anchor="end">0.0366%</text></g></g></svg>
